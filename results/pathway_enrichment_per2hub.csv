@@ -1,0 +1,41 @@
+database,term,adj_p_value,combined_score,n_genes,genes
+KEGG Pathways,Circadian rhythm,0.0,123565.44,7,"PER2, PER1, PER3, CRY2, CRY1, CLOCK, ARNTL"
+KEGG Pathways,Thyroid cancer,0.001755,1472.21,2,"MYC, TP53"
+KEGG Pathways,Bladder cancer,0.001755,1290.68,2,"MYC, TP53"
+KEGG Pathways,Circadian entrainment,0.000273,1228.51,3,"PER2, PER1, PER3"
+KEGG Pathways,Endometrial cancer,0.002937,827.2,2,"MYC, TP53"
+KEGG Pathways,Acute myeloid leukemia,0.003209,687.05,2,"PER2, MYC"
+KEGG Pathways,Central carbon metabolism in cancer,0.003209,649.31,2,"MYC, TP53"
+KEGG Pathways,Chronic myeloid leukemia,0.003361,583.86,2,"MYC, TP53"
+KEGG Pathways,Transcriptional misregulation in cancer,0.001402,501.09,3,"PER2, MYC, TP53"
+KEGG Pathways,Colorectal cancer,0.003871,497.41,2,"MYC, TP53"
+Reactome,Circadian Clock R-HSA-400253,0.0,9212.06,5,"PER2, PER1, CRY2, CRY1, CLOCK"
+Reactome,Activation Of NOXA And Translocation To Mitochondria R-HSA-111448,0.040165,3808.55,1,TP53
+Reactome,TFAP2 (AP-2) Family Regulates Transcription Of Cell Cycle Factors R-HSA-8866911,0.040165,3808.55,1,MYC
+Reactome,Insulin-like Growth Factor-2 mRNA Binding Proteins (IGF2BPs/IMPs/VICKZs) Bind RNA R-HSA-428359,0.040165,2398.85,1,MYC
+Reactome,RUNX3 Regulates CDKN1A Transcription R-HSA-8941855,0.040165,2398.85,1,TP53
+Reactome,Binding Of TCF/LEF:CTNNB1 To Target Gene Promoters R-HSA-4411364,0.040165,2008.48,1,MYC
+Reactome,RUNX3 Regulates WNT Signaling R-HSA-8951430,0.040165,2008.48,1,MYC
+Reactome,Activation Of PUMA And Translocation To Mitochondria R-HSA-139915,0.040165,1720.62,1,TP53
+Reactome,PI5P Regulates TP53 Acetylation R-HSA-6811555,0.040165,1720.62,1,TP53
+Reactome,TP53 Regulates Transcription Of Death Receptors And Ligands R-HSA-6803211,0.044316,1185.99,1,TP53
+GO Biological Process,Negative Regulation Of Glucocorticoid Receptor Signaling Pathway (GO:2000323),0.0,479608.16,4,"PER1, CRY2, CRY1, CLOCK"
+GO Biological Process,Regulation Of Glucocorticoid Receptor Signaling Pathway (GO:2000322),0.0,231009.37,4,"PER1, CRY2, CRY1, CLOCK"
+GO Biological Process,Photoperiodism (GO:0009648),0.0,182843.37,7,"PER2, PER1, PER3, CRY2, CRY1, TP53, CLOCK"
+GO Biological Process,Entrainment Of Circadian Clock By Photoperiod (GO:0043153),0.0,86688.55,6,"PER2, PER1, PER3, CRY2, CRY1, TP53"
+GO Biological Process,Negative Regulation Of Circadian Rhythm (GO:0042754),0.0,49801.3,3,"PER2, CRY2, CRY1"
+GO Biological Process,Negative Regulation Of Intracellular Steroid Hormone Receptor Signaling Pathway (GO:0033144),0.0,12568.92,4,"PER1, CRY2, CRY1, CLOCK"
+GO Biological Process,Regulation Of Hair Cycle (GO:0042634),0.000109,9746.03,2,"PER1, CLOCK"
+GO Biological Process,Negative Regulation Of Fibroblast Proliferation (GO:0048147),0.000386,4041.3,2,"MYC, TP53"
+GO Biological Process,Positive Regulation Of Intrinsic Apoptotic Signaling Pathway By P53 Class Mediator (GO:1902255),0.009807,3808.55,1,MYC
+GO Biological Process,Regulation Of Fat Cell Proliferation (GO:0070344),0.009807,3808.55,1,PER2
+WikiPathways,Melatonin Metabolism And Effects WP3298,0.0,43468.38,6,"PER2, PER1, PER3, CRY2, CRY1, CLOCK"
+WikiPathways,Metastatic Brain Tumor WP2249,5.5e-05,18306.98,2,"MYC, TP53"
+WikiPathways,Exercise Induced Circadian Regulation WP410,0.0,14814.46,5,"PER2, PER1, CRY2, CRY1, CLOCK"
+WikiPathways,Circadian Rhythm Genes WP3594,0.0,10264.77,7,"PER2, PER1, PER3, CRY2, CRY1, TP53, CLOCK"
+WikiPathways,Mammary Gland Development Pathway Involution Stage 4 Of 4 WP2815,0.00011,8368.26,2,"MYC, TP53"
+WikiPathways,Smith Magenis And Potocki Lupski Syndrome Copy Number Variation WP5381,0.0,6617.44,6,"PER1, MYC, CRY2, CRY1, TP53, CLOCK"
+WikiPathways,miRNAs Involved In DNA Damage Response WP1545,0.00023,4776.89,2,"MYC, TP53"
+WikiPathways,TP53 Network WP1742,0.00034,3488.77,2,"MYC, TP53"
+WikiPathways,Let 7 Inhibition Of ES Cell Reprogramming WP3299,0.008438,2955.69,1,MYC
+WikiPathways,lncRNA Mediated Mechanisms Of Therapeutic Resistance WP3672,0.008438,2955.69,1,TP53
